@@ -1,0 +1,38 @@
+(1) Lemma 1 on polarity graphs ER_q
+ q=3: n=13, e=24, triangles=4, alpha(ER_q)=5, s*=11
+   trial 0: girth>=5 ok, alpha(G-D)=6  (alpha(G)=5 <= this <= s*-1=10: True)
+   trial 1: girth>=5 ok, alpha(G-D)=6  (alpha(G)=5 <= this <= s*-1=10: True)
+   trial 2: girth>=5 ok, alpha(G-D)=6  (alpha(G)=5 <= this <= s*-1=10: True)
+ q=5: n=31, e=90, triangles=20, alpha(ER_q)=10, s*=23
+   trial 0: girth>=5 ok, alpha(G-D)=12  (alpha(G)=10 <= this <= s*-1=22: True)
+   trial 1: girth>=5 ok, alpha(G-D)=12  (alpha(G)=10 <= this <= s*-1=22: True)
+   trial 2: girth>=5 ok, alpha(G-D)=12  (alpha(G)=10 <= this <= s*-1=22: True)
+ q=7: n=57, e=224, triangles=56, alpha(ER_q)=15, s*=39
+   trial 0: girth>=5 ok, alpha(G-D)=20  (alpha(G)=15 <= this <= s*-1=38: True)
+   trial 1: girth>=5 ok, alpha(G-D)=21  (alpha(G)=15 <= this <= s*-1=38: True)
+   trial 2: girth>=5 ok, alpha(G-D)=21  (alpha(G)=15 <= this <= s*-1=38: True)
+(2) arithmetic of Lemma 1 (exact integers)
+   n=10: inequality holds on the grid
+   n=57: inequality holds on the grid
+   n=133: inequality holds on the grid
+   n=500: inequality holds on the grid
+   n=1000: inequality holds on the grid
+   n=2000: inequality holds on the grid
+(3) Theorem 2 on girth-5 graphs
+  [ER_3-D] n=13 alpha=6 pentagons P=11
+    k=4: |B|=10 <= k*alpha=24: True
+    k=4: core size 0, case 1, 2k*alpha >= n: True
+  [ER_5-D] n=31 alpha=12 pentagons P=102
+    k=6: |B|=19 <= k*alpha=72: True
+    k=6: core size 0, case 1, 2k*alpha >= n: True
+  [ER_7-D] n=57 alpha=20 pentagons P=417
+    k=7: |B|=4 <= k*alpha=140: True
+    k=7: core size 0, case 1, 2k*alpha >= n: True
+    k=8: |B|=35 <= k*alpha=160: True
+    k=8: core size 0, case 1, 2k*alpha >= n: True
+  [Hoffman-Singleton] n=50 alpha=15 pentagons P=1260
+    k=6: |B|=0 <= k*alpha=90: True
+    k=6: core size 50, case 2, 5P=6300 >= sum e(S_v)=6300; 40aP > n k^2(k-1)^2: True
+    k=7: |B|=0 <= k*alpha=105: True
+    k=7: core size 50, case 2, 5P=6300 >= sum e(S_v)=6300; 40aP > n k^2(k-1)^2: True
+ALL CHECKS PASSED
